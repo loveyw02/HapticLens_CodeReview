@@ -53,11 +53,17 @@ def create_hap_signal(signal_at_coords: np.ndarray, video_fs: float) -> tuple[np
 
     # ~33% in generation (5ms)
     assert len(signal_resampled_norm) == len(accel_resampled), f"Signal and Accel resampled lengths do not match: {len(signal_resampled_norm)}, {len(accel_resampled)}"
-    base_freq = 225
+    base_freq = 50
     freqs = base_freq + accel_resampled * 180
     delta_phases = 2 * np.pi * freqs / HAPTIC_SAMPLE_RATE
     phase_acc = np.cumsum(delta_phases) % (2 * np.pi)
     hap_signal = np.sin(phase_acc) * signal_resampled_norm
+
+
+    target_peak = 0.98
+    peak = np.max(np.abs(hap_signal))
+    if peak > 1e-8:
+        hap_signal = hap_signal / peak * target_peak
 
     # hap_signal: np.ndarray = hap_signal / np.max(np.abs(hap_signal)) * 0.9
     hap_signal = hap_signal.astype(np.float32)

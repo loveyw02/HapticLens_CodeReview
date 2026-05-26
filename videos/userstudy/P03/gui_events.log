@@ -1,0 +1,333 @@
+2026-05-26T18:51:16.021098 | Application Start | 
+2026-05-26T18:51:16.021098 | User Study Start | participant_id=P03, ab_flip=normal
+2026-05-26T18:51:27.901235 | Video Processed | videos/userstudy/training.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:51:27.910266 | Video Loaded | videos/userstudy/training.mp4, Acceleration Phase
+2026-05-26T18:51:28.491295 | UI Ready | Video: videos/userstudy/training.mp4, Processing Method: Acceleration Phase
+2026-05-26T18:52:43.920796 | Extract Point Changed | radius=12, position=(174, 123)
+2026-05-26T18:52:47.190058 | Extract Point Changed | radius=17, position=(174, 123)
+2026-05-26T18:52:47.229693 | Extract Point Changed | radius=32, position=(174, 123)
+2026-05-26T18:52:58.416156 | Video Processed | videos/userstudy/gun.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:52:58.424162 | Video Loaded | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T18:52:58.714193 | Video Reloaded, UI Ready | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T18:53:26.799647 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:53:26.837159 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:53:28.121968 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:53:51.942346 | Pose Analysis Completed | tracks=2, model=yolo11n-pose.pt, confidence=0.35, track_match_threshold=0.15, max_frame_gap=12, min_track_frames=3
+2026-05-26T18:53:56.629382 | Video Scrub (keyboard) | 0->0
+2026-05-26T18:53:56.691982 | Playback Started from UI | 
+2026-05-26T18:53:58.608243 | Pose Tracks Merged | merge_ids=[1, 2], merged_id=1
+2026-05-26T18:54:01.921340 | Playback Stopped from UI | 
+2026-05-26T18:54:05.294384 | Pose Haptic Tracks Generated | tracks=7, people=[1], parts=['head', 'left_forearm', 'left_leg', 'left_upper_arm', 'right_forearm', 'right_leg', 'right_upper_arm']
+2026-05-26T18:54:06.489463 | Extract Point Changed | radius=34, position=(180, 320)
+2026-05-26T18:54:06.561514 | Extract Point Changed | radius=44, position=(180, 320)
+2026-05-26T18:54:06.618520 | Extract Point Changed | radius=49, position=(180, 320)
+2026-05-26T18:54:07.056964 | Extract Point Changed | radius=54, position=(180, 320)
+2026-05-26T18:54:07.133128 | Extract Point Changed | radius=74, position=(180, 320)
+2026-05-26T18:54:07.198022 | Extract Point Changed | radius=79, position=(180, 320)
+2026-05-26T18:54:07.407475 | Extract Point Changed | radius=84, position=(180, 320)
+2026-05-26T18:54:07.479600 | Extract Point Changed | radius=104, position=(180, 320)
+2026-05-26T18:54:07.723815 | Extract Point Changed | radius=109, position=(180, 320)
+2026-05-26T18:54:07.798512 | Extract Point Changed | radius=129, position=(180, 320)
+2026-05-26T18:54:08.057270 | Extract Point Changed | radius=134, position=(180, 320)
+2026-05-26T18:54:08.132717 | Extract Point Changed | radius=144, position=(180, 320)
+2026-05-26T18:54:08.441063 | Extract Point Changed | radius=154, position=(180, 320)
+2026-05-26T18:54:08.517150 | Extract Point Changed | radius=169, position=(180, 320)
+2026-05-26T18:54:08.858072 | Extract Point Changed | radius=174, position=(180, 320)
+2026-05-26T18:54:08.936112 | Extract Point Changed | radius=179, position=(180, 320)
+2026-05-26T18:54:10.493442 | Extract Point Changed | radius=179, position=(186, 396)
+2026-05-26T18:54:10.643579 | Extract Point Changed | radius=179, position=(186, 410)
+2026-05-26T18:54:10.716292 | Extract Point Changed | radius=179, position=(186, 427)
+2026-05-26T18:54:10.775813 | Extract Point Changed | radius=179, position=(187, 435)
+2026-05-26T18:54:10.836373 | Extract Point Changed | radius=179, position=(187, 440)
+2026-05-26T18:54:10.896232 | Extract Point Changed | radius=179, position=(187, 446)
+2026-05-26T18:54:10.956316 | Extract Point Changed | radius=179, position=(187, 451)
+2026-05-26T18:54:11.016247 | Extract Point Changed | radius=179, position=(187, 454)
+2026-05-26T18:54:11.083699 | Extract Point Changed | radius=179, position=(187, 457)
+2026-05-26T18:54:11.151732 | Extract Point Changed | radius=179, position=(186, 459)
+2026-05-26T18:54:11.219100 | Extract Point Changed | radius=179, position=(186, 463)
+2026-05-26T18:54:11.287118 | Extract Point Changed | radius=179, position=(186, 464)
+2026-05-26T18:54:11.576967 | Extract Point Changed | radius=179, position=(184, 464)
+2026-05-26T18:54:11.656143 | Extract Point Changed | radius=179, position=(182, 464)
+2026-05-26T18:54:12.111137 | Extract Point Changed | radius=179, position=(181, 464)
+2026-05-26T18:54:12.189507 | Extract Point Changed | radius=179, position=(178, 463)
+2026-05-26T18:54:12.928074 | Extract Point Changed | radius=179, position=(178, 461)
+2026-05-26T18:54:13.006500 | Extract Point Changed | radius=179, position=(178, 457)
+2026-05-26T18:54:13.211640 | Extract Point Changed | radius=179, position=(178, 455)
+2026-05-26T18:54:13.896131 | Extract Point Changed | radius=179, position=(180, 455)
+2026-05-26T18:54:13.973367 | Extract Point Changed | radius=179, position=(180, 457)
+2026-05-26T18:54:14.179479 | Extract Point Changed | radius=179, position=(181, 458)
+2026-05-26T18:54:14.830124 | Extract Point Changed | radius=179, position=(180, 458)
+2026-05-26T18:54:14.908348 | Extract Point Changed | radius=179, position=(178, 458)
+2026-05-26T18:54:19.451170 | Submit Signal | video_path=C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, video_processing_method=Acceleration Phase, extract_point=(178, 458), extract_radius=179, subtract_global_avg=True, rms_instead_of_mean=False, use_ang_extraction=False, pose_tracks=7
+2026-05-26T18:54:33.840647 | Video Processed | videos/userstudy/ace_combat.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:54:33.868591 | Video Loaded | videos/userstudy/ace_combat.mp4, Acceleration Phase
+2026-05-26T18:54:34.560242 | Video Reloaded, UI Ready | videos/userstudy/ace_combat.mp4, Acceleration Phase
+2026-05-26T18:55:17.085377 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:55:17.128372 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:55:18.480255 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:55:20.134766 | Extract Point Changed | radius=19, position=(180, 320)
+2026-05-26T18:55:34.559076 | Pose Analysis Completed | tracks=2, model=yolo11n-pose.pt, confidence=0.35, track_match_threshold=0.15, max_frame_gap=12, min_track_frames=3
+2026-05-26T18:55:36.131642 | Pose Tracks Merged | merge_ids=[1, 2], merged_id=1
+2026-05-26T18:55:47.542209 | Pose Haptic Tracks Generated | tracks=7, people=[1], parts=['head', 'left_forearm', 'left_leg', 'left_upper_arm', 'right_forearm', 'right_leg', 'right_upper_arm']
+2026-05-26T18:56:05.905041 | Extract Point Changed | radius=24, position=(180, 320)
+2026-05-26T18:56:06.016310 | Extract Point Changed | radius=29, position=(180, 320)
+2026-05-26T18:56:06.129305 | Extract Point Changed | radius=34, position=(180, 320)
+2026-05-26T18:56:06.243127 | Extract Point Changed | radius=39, position=(180, 320)
+2026-05-26T18:56:06.439334 | Extract Point Changed | radius=34, position=(180, 320)
+2026-05-26T18:56:06.554695 | Extract Point Changed | radius=19, position=(180, 320)
+2026-05-26T18:56:07.570451 | Application Exit | 
+2026-05-26T18:56:12.993702 | Application Start | 
+2026-05-26T18:56:12.993702 | User Study Start | participant_id=P03, ab_flip=normal
+2026-05-26T18:56:25.344554 | Video Processed | videos/userstudy/training.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:56:25.354545 | Video Loaded | videos/userstudy/training.mp4, Acceleration Phase
+2026-05-26T18:56:25.906616 | UI Ready | Video: videos/userstudy/training.mp4, Processing Method: Acceleration Phase
+2026-05-26T18:56:29.272222 | Extract Point Changed | radius=12, position=(202, 122)
+2026-05-26T18:56:29.539107 | Extract Point Changed | radius=22, position=(202, 122)
+2026-05-26T18:56:29.578317 | Extract Point Changed | radius=27, position=(202, 122)
+2026-05-26T18:56:40.796077 | Video Processed | videos/userstudy/gun.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:56:40.804078 | Video Loaded | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T18:56:41.097168 | Video Reloaded, UI Ready | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T18:57:12.816157 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:57:12.854237 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:57:14.090373 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:57:32.322110 | Pose Analysis Completed | tracks=2, model=yolo11n-pose.pt, confidence=0.35, track_match_threshold=0.15, max_frame_gap=12, min_track_frames=3
+2026-05-26T18:57:39.061895 | Video Scrub (keyboard) | 0->0
+2026-05-26T18:57:39.161877 | Playback Started from UI | 
+2026-05-26T18:57:40.971011 | Pose Tracks Merged | merge_ids=[1, 2], merged_id=1
+2026-05-26T18:57:42.000115 | Playback Stopped from UI | 
+2026-05-26T18:57:43.151933 | Extract Point Changed | radius=29, position=(180, 320)
+2026-05-26T18:57:43.228342 | Extract Point Changed | radius=54, position=(180, 320)
+2026-05-26T18:57:43.296370 | Extract Point Changed | radius=59, position=(180, 320)
+2026-05-26T18:57:43.362345 | Extract Point Changed | radius=64, position=(180, 320)
+2026-05-26T18:57:43.651179 | Extract Point Changed | radius=69, position=(180, 320)
+2026-05-26T18:57:43.730597 | Extract Point Changed | radius=89, position=(180, 320)
+2026-05-26T18:57:43.809202 | Extract Point Changed | radius=94, position=(180, 320)
+2026-05-26T18:57:44.001458 | Extract Point Changed | radius=99, position=(180, 320)
+2026-05-26T18:57:44.084095 | Extract Point Changed | radius=124, position=(180, 320)
+2026-05-26T18:57:44.351352 | Extract Point Changed | radius=129, position=(180, 320)
+2026-05-26T18:57:44.436161 | Extract Point Changed | radius=149, position=(180, 320)
+2026-05-26T18:57:44.511178 | Extract Point Changed | radius=154, position=(180, 320)
+2026-05-26T18:57:44.936053 | Extract Point Changed | radius=159, position=(180, 320)
+2026-05-26T18:57:45.419170 | Extract Point Changed | radius=164, position=(180, 320)
+2026-05-26T18:57:45.510111 | Extract Point Changed | radius=174, position=(180, 320)
+2026-05-26T18:57:45.588119 | Extract Point Changed | radius=179, position=(180, 320)
+2026-05-26T18:57:46.387491 | Extract Point Changed | radius=179, position=(233, 266)
+2026-05-26T18:57:46.479022 | Extract Point Changed | radius=179, position=(224, 292)
+2026-05-26T18:57:46.559072 | Extract Point Changed | radius=179, position=(214, 317)
+2026-05-26T18:57:46.637146 | Extract Point Changed | radius=179, position=(211, 331)
+2026-05-26T18:57:46.717164 | Extract Point Changed | radius=179, position=(207, 348)
+2026-05-26T18:57:46.804234 | Extract Point Changed | radius=179, position=(202, 370)
+2026-05-26T18:57:46.891209 | Extract Point Changed | radius=179, position=(196, 384)
+2026-05-26T18:57:46.979018 | Extract Point Changed | radius=179, position=(191, 393)
+2026-05-26T18:57:47.066707 | Extract Point Changed | radius=179, position=(184, 404)
+2026-05-26T18:57:47.154271 | Extract Point Changed | radius=179, position=(180, 411)
+2026-05-26T18:57:47.243373 | Extract Point Changed | radius=179, position=(175, 420)
+2026-05-26T18:57:47.331346 | Extract Point Changed | radius=179, position=(173, 429)
+2026-05-26T18:57:47.420984 | Extract Point Changed | radius=179, position=(171, 437)
+2026-05-26T18:57:47.508751 | Extract Point Changed | radius=179, position=(170, 444)
+2026-05-26T18:57:47.598906 | Extract Point Changed | radius=179, position=(171, 449)
+2026-05-26T18:57:47.688709 | Extract Point Changed | radius=179, position=(174, 454)
+2026-05-26T18:57:47.777247 | Extract Point Changed | radius=179, position=(178, 457)
+2026-05-26T18:57:47.865269 | Extract Point Changed | radius=179, position=(182, 458)
+2026-05-26T18:57:48.338068 | Extract Point Changed | radius=179, position=(181, 458)
+2026-05-26T18:57:48.430748 | Extract Point Changed | radius=179, position=(180, 459)
+2026-05-26T18:57:52.028340 | Pose Haptic Tracks Generated | tracks=9, people=[1], parts=['head', 'left_forearm', 'left_leg', 'left_upper_arm', 'lower_torso', 'right_forearm', 'right_leg', 'right_upper_arm', 'upper_torso']
+2026-05-26T18:57:55.177079 | Submit Signal | video_path=C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, video_processing_method=Acceleration Phase, extract_point=(180, 459), extract_radius=179, subtract_global_avg=True, rms_instead_of_mean=False, use_ang_extraction=True, pose_tracks=9
+2026-05-26T18:58:09.643500 | Video Processed | videos/userstudy/ace_combat.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:58:09.675501 | Video Loaded | videos/userstudy/ace_combat.mp4, Acceleration Phase
+2026-05-26T18:58:10.320303 | Video Reloaded, UI Ready | videos/userstudy/ace_combat.mp4, Acceleration Phase
+2026-05-26T18:58:11.534697 | Application Exit | 
+2026-05-26T18:59:46.959677 | Application Start | 
+2026-05-26T18:59:46.959677 | User Study Start | participant_id=P03, ab_flip=normal
+2026-05-26T18:59:58.802822 | Video Processed | videos/userstudy/training.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:59:58.812826 | Video Loaded | videos/userstudy/training.mp4, Acceleration Phase
+2026-05-26T18:59:59.379322 | UI Ready | Video: videos/userstudy/training.mp4, Processing Method: Acceleration Phase
+2026-05-26T19:00:03.197639 | Extract Point Changed | radius=12, position=(125, 95)
+2026-05-26T19:00:03.497884 | Extract Point Changed | radius=17, position=(125, 95)
+2026-05-26T19:00:03.537732 | Extract Point Changed | radius=27, position=(125, 95)
+2026-05-26T19:00:03.581287 | Extract Point Changed | radius=32, position=(125, 95)
+2026-05-26T19:00:16.004687 | Video Processed | videos/userstudy/gun.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:00:16.013194 | Video Loaded | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T19:00:16.289546 | Video Reloaded, UI Ready | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T19:00:50.859165 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:00:50.897196 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T19:00:52.185807 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T19:03:21.728092 | Algorithm Changed | Linear Phase Based
+2026-05-26T19:03:40.603342 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Linear Phase Based, phase_algo=PhaseAlgorithm.LINEAR, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:04:06.145144 | Pose Analysis Completed | tracks=2, model=yolo11n-pose.pt, confidence=0.35, track_match_threshold=0.15, max_frame_gap=12, min_track_frames=3
+2026-05-26T19:04:08.130286 | Video Scrub (keyboard) | 0->0
+2026-05-26T19:04:08.229893 | Playback Started from UI | 
+2026-05-26T19:04:09.362360 | Playback Stopped from UI | 
+2026-05-26T19:04:09.868570 | Pose Tracks Merged | merge_ids=[1, 2], merged_id=1
+2026-05-26T19:04:13.194117 | Pose Haptic Tracks Generated | tracks=7, people=[1], parts=['head', 'left_forearm', 'left_leg', 'left_upper_arm', 'right_forearm', 'right_leg', 'right_upper_arm']
+2026-05-26T19:04:30.935130 | Submit Signal | video_path=C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, video_processing_method=Linear Phase Based, extract_point=(180, 320), extract_radius=24, subtract_global_avg=True, rms_instead_of_mean=False, use_ang_extraction=False, pose_tracks=7
+2026-05-26T19:04:45.258545 | Video Processed | videos/userstudy/ace_combat.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:04:45.287555 | Video Loaded | videos/userstudy/ace_combat.mp4, Acceleration Phase
+2026-05-26T19:04:45.977163 | Video Reloaded, UI Ready | videos/userstudy/ace_combat.mp4, Acceleration Phase
+2026-05-26T19:04:48.014193 | Application Exit | 
+2026-05-26T19:07:04.016242 | Application Start | 
+2026-05-26T19:07:04.016242 | User Study Start | participant_id=P03, ab_flip=normal
+2026-05-26T19:07:16.081477 | Video Processed | videos/userstudy/training.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:07:16.091438 | Video Loaded | videos/userstudy/training.mp4, Acceleration Phase
+2026-05-26T19:07:16.729500 | UI Ready | Video: videos/userstudy/training.mp4, Processing Method: Acceleration Phase
+2026-05-26T19:07:19.956163 | Extract Point Changed | radius=12, position=(118, 79)
+2026-05-26T19:07:20.239193 | Extract Point Changed | radius=17, position=(118, 79)
+2026-05-26T19:07:20.280200 | Extract Point Changed | radius=22, position=(118, 79)
+2026-05-26T19:07:30.727277 | Video Processed | videos/userstudy/gun.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:07:30.736281 | Video Loaded | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T19:07:31.013171 | Video Reloaded, UI Ready | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T19:08:00.370293 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:08:00.408308 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T19:08:01.687784 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T19:08:06.361465 | Algorithm Changed | Linear Phase Based
+2026-05-26T19:08:25.337441 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Linear Phase Based, phase_algo=PhaseAlgorithm.LINEAR, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:08:47.776282 | Pose Analysis Completed | tracks=2, model=yolo11n-pose.pt, confidence=0.35, track_match_threshold=0.15, max_frame_gap=12, min_track_frames=3
+2026-05-26T19:08:59.453103 | Video Scrub (keyboard) | 0->0
+2026-05-26T19:08:59.552842 | Playback Started from UI | 
+2026-05-26T19:09:00.685109 | Playback Stopped from UI | 
+2026-05-26T19:09:01.424825 | Pose Tracks Merged | merge_ids=[1, 2], merged_id=1
+2026-05-26T19:09:04.876611 | Extract Point Changed | radius=29, position=(180, 320)
+2026-05-26T19:09:04.949148 | Extract Point Changed | radius=49, position=(180, 320)
+2026-05-26T19:09:05.013184 | Extract Point Changed | radius=54, position=(180, 320)
+2026-05-26T19:09:05.345197 | Extract Point Changed | radius=59, position=(180, 320)
+2026-05-26T19:09:05.417321 | Extract Point Changed | radius=79, position=(180, 320)
+2026-05-26T19:09:05.478347 | Extract Point Changed | radius=84, position=(180, 320)
+2026-05-26T19:09:05.693142 | Extract Point Changed | radius=89, position=(180, 320)
+2026-05-26T19:09:05.769258 | Extract Point Changed | radius=109, position=(180, 320)
+2026-05-26T19:09:05.993735 | Extract Point Changed | radius=114, position=(180, 320)
+2026-05-26T19:09:06.072434 | Extract Point Changed | radius=134, position=(180, 320)
+2026-05-26T19:09:06.361342 | Extract Point Changed | radius=139, position=(180, 320)
+2026-05-26T19:09:06.445224 | Extract Point Changed | radius=144, position=(180, 320)
+2026-05-26T19:09:06.694702 | Extract Point Changed | radius=154, position=(180, 320)
+2026-05-26T19:09:06.772228 | Extract Point Changed | radius=169, position=(180, 320)
+2026-05-26T19:09:06.878788 | Extract Point Changed | radius=174, position=(180, 320)
+2026-05-26T19:09:07.829567 | Extract Point Changed | radius=174, position=(210, 324)
+2026-05-26T19:09:07.909823 | Extract Point Changed | radius=174, position=(202, 343)
+2026-05-26T19:09:07.976831 | Extract Point Changed | radius=174, position=(192, 371)
+2026-05-26T19:09:08.045356 | Extract Point Changed | radius=174, position=(189, 378)
+2026-05-26T19:09:08.112845 | Extract Point Changed | radius=174, position=(187, 388)
+2026-05-26T19:09:08.181503 | Extract Point Changed | radius=174, position=(187, 392)
+2026-05-26T19:09:08.249501 | Extract Point Changed | radius=174, position=(185, 402)
+2026-05-26T19:09:08.320512 | Extract Point Changed | radius=174, position=(182, 411)
+2026-05-26T19:09:08.430060 | Extract Point Changed | radius=174, position=(182, 412)
+2026-05-26T19:09:08.511334 | Extract Point Changed | radius=174, position=(180, 423)
+2026-05-26T19:09:08.586890 | Extract Point Changed | radius=174, position=(178, 431)
+2026-05-26T19:09:08.660901 | Extract Point Changed | radius=174, position=(177, 438)
+2026-05-26T19:09:08.735112 | Extract Point Changed | radius=174, position=(177, 445)
+2026-05-26T19:09:08.810559 | Extract Point Changed | radius=174, position=(180, 450)
+2026-05-26T19:09:08.884918 | Extract Point Changed | radius=174, position=(180, 457)
+2026-05-26T19:09:08.961579 | Extract Point Changed | radius=174, position=(180, 458)
+2026-05-26T19:09:09.038462 | Extract Point Changed | radius=174, position=(180, 459)
+2026-05-26T19:09:09.196540 | Extract Point Changed | radius=174, position=(180, 460)
+2026-05-26T19:09:09.284611 | Extract Point Changed | radius=174, position=(178, 466)
+2026-05-26T19:09:14.901166 | Pose Haptic Tracks Generated | tracks=7, people=[1], parts=['head', 'left_forearm', 'left_leg', 'left_upper_arm', 'right_forearm', 'right_leg', 'right_upper_arm']
+2026-05-26T19:09:24.471888 | Extract Point Changed | radius=179, position=(178, 466)
+2026-05-26T19:09:24.647136 | Extract Point Changed | radius=180, position=(178, 466)
+2026-05-26T19:09:24.834149 | Extract Point Changed | radius=180, position=(178, 466)
+2026-05-26T19:09:25.498615 | Application Exit | 
+2026-05-26T19:09:30.927099 | Application Start | 
+2026-05-26T19:09:30.927099 | User Study Start | participant_id=P03, ab_flip=normal
+2026-05-26T19:09:42.715840 | Video Processed | videos/userstudy/training.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:09:42.725367 | Video Loaded | videos/userstudy/training.mp4, Acceleration Phase
+2026-05-26T19:09:43.299321 | UI Ready | Video: videos/userstudy/training.mp4, Processing Method: Acceleration Phase
+2026-05-26T19:09:46.442563 | Extract Point Changed | radius=12, position=(209, 94)
+2026-05-26T19:09:46.659560 | Extract Point Changed | radius=17, position=(209, 94)
+2026-05-26T19:09:46.699302 | Extract Point Changed | radius=22, position=(209, 94)
+2026-05-26T19:09:46.721068 | Extract Point Changed | radius=27, position=(209, 94)
+2026-05-26T19:09:46.745727 | Extract Point Changed | radius=32, position=(209, 94)
+2026-05-26T19:09:57.475387 | Video Processed | videos/userstudy/gun.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:09:57.483324 | Video Loaded | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T19:09:57.766515 | Video Reloaded, UI Ready | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T19:10:24.140286 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:10:24.177301 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T19:10:25.456144 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T19:10:26.092144 | Algorithm Changed | Linear Phase Based
+2026-05-26T19:10:45.047148 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Linear Phase Based, phase_algo=PhaseAlgorithm.LINEAR, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:11:15.517302 | Application Start | 
+2026-05-26T19:11:15.517302 | User Study Start | participant_id=P03, ab_flip=normal
+2026-05-26T19:11:27.513221 | Video Processed | videos/userstudy/training.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:11:27.522836 | Video Loaded | videos/userstudy/training.mp4, Acceleration Phase
+2026-05-26T19:11:28.077326 | UI Ready | Video: videos/userstudy/training.mp4, Processing Method: Acceleration Phase
+2026-05-26T19:11:30.911017 | Extract Point Changed | radius=22, position=(160, 90)
+2026-05-26T19:11:30.951602 | Extract Point Changed | radius=27, position=(160, 90)
+2026-05-26T19:11:31.462449 | Extract Point Changed | radius=27, position=(197, 126)
+2026-05-26T19:11:41.092495 | Video Processed | videos/userstudy/gun.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:11:41.101606 | Video Loaded | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T19:11:41.384854 | Video Reloaded, UI Ready | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T19:12:08.341060 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:12:08.379161 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T19:12:09.674722 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T19:12:11.762230 | Algorithm Changed | Linear Phase Based
+2026-05-26T19:12:31.250138 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Linear Phase Based, phase_algo=PhaseAlgorithm.LINEAR, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:13:32.135212 | Application Start | 
+2026-05-26T19:13:32.135212 | User Study Start | participant_id=P03, ab_flip=normal
+2026-05-26T19:13:43.993746 | Video Processed | videos/userstudy/training.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:13:44.002743 | Video Loaded | videos/userstudy/training.mp4, Acceleration Phase
+2026-05-26T19:13:44.560156 | UI Ready | Video: videos/userstudy/training.mp4, Processing Method: Acceleration Phase
+2026-05-26T19:13:49.592016 | Extract Point Changed | radius=12, position=(240, 138)
+2026-05-26T19:13:49.891875 | Extract Point Changed | radius=17, position=(240, 138)
+2026-05-26T19:13:49.932127 | Extract Point Changed | radius=22, position=(240, 138)
+2026-05-26T19:14:00.395718 | Video Processed | videos/userstudy/gun.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:14:00.403731 | Video Loaded | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T19:14:00.682392 | Video Reloaded, UI Ready | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T19:14:38.391682 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:14:38.433692 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T19:14:39.681085 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T19:14:40.417022 | Algorithm Changed | Linear Phase Based
+2026-05-26T19:14:59.389471 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Linear Phase Based, phase_algo=PhaseAlgorithm.LINEAR, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:15:23.617555 | Pose Analysis Completed | tracks=2, model=yolo11n-pose.pt, confidence=0.35, track_match_threshold=0.15, max_frame_gap=12, min_track_frames=3
+2026-05-26T19:15:30.056752 | Video Scrub (keyboard) | 0->0
+2026-05-26T19:15:30.139620 | Playback Started from UI | 
+2026-05-26T19:15:31.586159 | Pose Tracks Merged | merge_ids=[1, 2], merged_id=1
+2026-05-26T19:15:34.908147 | Playback Stopped from UI | 
+2026-05-26T19:15:36.471204 | Pose Haptic Tracks Generated | tracks=7, people=[1], parts=['head', 'left_forearm', 'left_leg', 'left_upper_arm', 'right_forearm', 'right_leg', 'right_upper_arm']
+2026-05-26T19:15:38.115238 | Extract Point Changed | radius=34, position=(180, 320)
+2026-05-26T19:15:38.188059 | Extract Point Changed | radius=44, position=(180, 320)
+2026-05-26T19:15:38.247108 | Extract Point Changed | radius=54, position=(180, 320)
+2026-05-26T19:15:38.633019 | Extract Point Changed | radius=59, position=(180, 320)
+2026-05-26T19:15:38.706128 | Extract Point Changed | radius=64, position=(180, 320)
+2026-05-26T19:15:38.932698 | Extract Point Changed | radius=69, position=(180, 320)
+2026-05-26T19:15:39.008102 | Extract Point Changed | radius=74, position=(180, 320)
+2026-05-26T19:15:39.232944 | Extract Point Changed | radius=79, position=(180, 320)
+2026-05-26T19:15:39.532935 | Extract Point Changed | radius=84, position=(180, 320)
+2026-05-26T19:15:39.716674 | Extract Point Changed | radius=89, position=(180, 320)
+2026-05-26T19:15:39.792208 | Extract Point Changed | radius=109, position=(180, 320)
+2026-05-26T19:15:39.856372 | Extract Point Changed | radius=114, position=(180, 320)
+2026-05-26T19:15:40.016920 | Extract Point Changed | radius=124, position=(180, 320)
+2026-05-26T19:15:40.096627 | Extract Point Changed | radius=139, position=(180, 320)
+2026-05-26T19:15:40.367269 | Extract Point Changed | radius=144, position=(180, 320)
+2026-05-26T19:15:40.449695 | Extract Point Changed | radius=159, position=(180, 320)
+2026-05-26T19:15:40.884850 | Extract Point Changed | radius=164, position=(180, 320)
+2026-05-26T19:15:40.968300 | Extract Point Changed | radius=174, position=(180, 320)
+2026-05-26T19:15:41.042305 | Extract Point Changed | radius=179, position=(180, 320)
+2026-05-26T19:15:41.685193 | Extract Point Changed | radius=179, position=(226, 335)
+2026-05-26T19:15:41.785377 | Extract Point Changed | radius=179, position=(226, 345)
+2026-05-26T19:15:41.872147 | Extract Point Changed | radius=179, position=(220, 386)
+2026-05-26T19:15:41.944394 | Extract Point Changed | radius=179, position=(218, 407)
+2026-05-26T19:15:42.018019 | Extract Point Changed | radius=179, position=(217, 420)
+2026-05-26T19:15:42.089757 | Extract Point Changed | radius=179, position=(213, 436)
+2026-05-26T19:15:42.163341 | Extract Point Changed | radius=179, position=(210, 451)
+2026-05-26T19:15:42.237277 | Extract Point Changed | radius=179, position=(201, 477)
+2026-05-26T19:15:42.310427 | Extract Point Changed | radius=179, position=(200, 481)
+2026-05-26T19:15:42.468828 | Extract Point Changed | radius=179, position=(199, 481)
+2026-05-26T19:15:42.555159 | Extract Point Changed | radius=179, position=(197, 481)
+2026-05-26T19:15:42.631192 | Extract Point Changed | radius=179, position=(196, 481)
+2026-05-26T19:15:42.705217 | Extract Point Changed | radius=179, position=(195, 477)
+2026-05-26T19:15:42.780239 | Extract Point Changed | radius=179, position=(194, 472)
+2026-05-26T19:15:42.853249 | Extract Point Changed | radius=179, position=(192, 469)
+2026-05-26T19:15:42.925276 | Extract Point Changed | radius=179, position=(192, 467)
+2026-05-26T19:15:42.997656 | Extract Point Changed | radius=179, position=(191, 465)
+2026-05-26T19:15:43.070947 | Extract Point Changed | radius=179, position=(190, 461)
+2026-05-26T19:15:43.186390 | Extract Point Changed | radius=179, position=(189, 459)
+2026-05-26T19:15:43.273326 | Extract Point Changed | radius=179, position=(187, 451)
+2026-05-26T19:15:43.419711 | Extract Point Changed | radius=179, position=(187, 450)
+2026-05-26T19:15:43.686595 | Extract Point Changed | radius=179, position=(186, 450)
+2026-05-26T19:15:43.772923 | Extract Point Changed | radius=179, position=(185, 450)
+2026-05-26T19:15:43.870080 | Extract Point Changed | radius=179, position=(184, 451)
+2026-05-26T19:15:43.958961 | Extract Point Changed | radius=179, position=(180, 457)
+2026-05-26T19:15:44.034976 | Extract Point Changed | radius=179, position=(178, 458)
+2026-05-26T19:15:46.155750 | Submit Signal | video_path=C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, video_processing_method=Linear Phase Based, extract_point=(178, 458), extract_radius=179, subtract_global_avg=True, rms_instead_of_mean=False, use_ang_extraction=True, pose_tracks=7
+2026-05-26T19:16:00.384239 | Video Processed | videos/userstudy/ace_combat.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T19:16:00.412223 | Video Loaded | videos/userstudy/ace_combat.mp4, Acceleration Phase
+2026-05-26T19:16:01.064512 | Video Reloaded, UI Ready | videos/userstudy/ace_combat.mp4, Acceleration Phase
+2026-05-26T19:16:07.642345 | Application Exit | 

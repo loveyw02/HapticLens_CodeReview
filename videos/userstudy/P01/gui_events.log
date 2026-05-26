@@ -2278,3 +2278,169 @@
 2026-05-26T10:37:58.060144 | Algorithm Changed | Spatiotemporal Saliency
 2026-05-26T10:37:59.462221 | Algorithm Changed | Acceleration Phase
 2026-05-26T12:42:23.575818 | Application Exit | 
+2026-05-26T14:24:55.881186 | Application Start | 
+2026-05-26T14:24:55.881186 | User Study Start | participant_id=P01, ab_flip=normal
+2026-05-26T14:25:10.363006 | Video Processed | videos/userstudy/training.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T14:25:10.371541 | Video Loaded | videos/userstudy/training.mp4, Acceleration Phase
+2026-05-26T14:25:11.025396 | UI Ready | Video: videos/userstudy/training.mp4, Processing Method: Acceleration Phase
+2026-05-26T14:25:16.640602 | Extract Point Changed | radius=12, position=(235, 127)
+2026-05-26T14:25:18.925923 | Extract Point Changed | radius=17, position=(235, 127)
+2026-05-26T14:25:18.964477 | Extract Point Changed | radius=22, position=(235, 127)
+2026-05-26T14:25:39.013450 | Video Processed | videos/userstudy/gun.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T14:25:39.022035 | Video Loaded | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T14:25:39.344027 | Video Reloaded, UI Ready | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T14:28:53.468457 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\HapticLens_CodeReview\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T14:28:53.510593 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\HapticLens_CodeReview\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T14:28:54.857673 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\HapticLens_CodeReview\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T14:34:57.877481 | Application Exit | 
+2026-05-26T18:07:53.833117 | Application Start | 
+2026-05-26T18:07:53.833117 | User Study Start | participant_id=P01, ab_flip=normal
+2026-05-26T18:08:11.399742 | Video Processed | videos/userstudy/training.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:08:11.408744 | Video Loaded | videos/userstudy/training.mp4, Acceleration Phase
+2026-05-26T18:08:12.008280 | UI Ready | Video: videos/userstudy/training.mp4, Processing Method: Acceleration Phase
+2026-05-26T18:08:18.053204 | Extract Point Changed | radius=12, position=(136, 81)
+2026-05-26T18:08:18.386640 | Extract Point Changed | radius=22, position=(136, 81)
+2026-05-26T18:08:18.426605 | Extract Point Changed | radius=32, position=(136, 81)
+2026-05-26T18:08:30.069873 | Video Processed | videos/userstudy/gun.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:08:30.078875 | Video Loaded | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T18:08:30.361944 | Video Reloaded, UI Ready | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T18:08:57.580543 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:08:57.621552 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:08:58.884691 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:09:27.477882 | Extract Point Changed | radius=29, position=(180, 320)
+2026-05-26T18:09:27.526570 | Extract Point Changed | radius=54, position=(180, 320)
+2026-05-26T18:09:27.561578 | Extract Point Changed | radius=59, position=(180, 320)
+2026-05-26T18:09:27.598586 | Extract Point Changed | radius=64, position=(180, 320)
+2026-05-26T18:09:27.878679 | Extract Point Changed | radius=69, position=(180, 320)
+2026-05-26T18:09:28.095055 | Extract Point Changed | radius=74, position=(180, 320)
+2026-05-26T18:09:28.153745 | Extract Point Changed | radius=94, position=(180, 320)
+2026-05-26T18:09:28.199755 | Extract Point Changed | radius=99, position=(180, 320)
+2026-05-26T18:09:28.478884 | Extract Point Changed | radius=104, position=(180, 320)
+2026-05-26T18:09:28.529391 | Extract Point Changed | radius=124, position=(180, 320)
+2026-05-26T18:09:28.567399 | Extract Point Changed | radius=129, position=(180, 320)
+2026-05-26T18:09:28.845670 | Extract Point Changed | radius=134, position=(180, 320)
+2026-05-26T18:09:28.898058 | Extract Point Changed | radius=159, position=(180, 320)
+2026-05-26T18:09:29.179204 | Extract Point Changed | radius=169, position=(180, 320)
+2026-05-26T18:09:29.234966 | Extract Point Changed | radius=174, position=(180, 320)
+2026-05-26T18:09:29.275975 | Extract Point Changed | radius=179, position=(180, 320)
+2026-05-26T18:09:30.064336 | Extract Point Changed | radius=179, position=(199, 332)
+2026-05-26T18:09:30.120025 | Extract Point Changed | radius=179, position=(192, 368)
+2026-05-26T18:09:30.161034 | Extract Point Changed | radius=179, position=(177, 430)
+2026-05-26T18:09:30.205044 | Extract Point Changed | radius=179, position=(171, 460)
+2026-05-26T18:09:30.247054 | Extract Point Changed | radius=179, position=(170, 473)
+2026-05-26T18:09:30.530385 | Extract Point Changed | radius=179, position=(172, 473)
+2026-05-26T18:09:30.586242 | Extract Point Changed | radius=179, position=(187, 466)
+2026-05-26T18:09:30.628251 | Extract Point Changed | radius=179, position=(190, 463)
+2026-05-26T18:09:30.697189 | Extract Point Changed | radius=179, position=(190, 461)
+2026-05-26T18:09:30.752878 | Extract Point Changed | radius=179, position=(192, 451)
+2026-05-26T18:09:30.794887 | Extract Point Changed | radius=179, position=(194, 446)
+2026-05-26T18:09:30.930713 | Extract Point Changed | radius=179, position=(193, 446)
+2026-05-26T18:09:30.986865 | Extract Point Changed | radius=179, position=(190, 446)
+2026-05-26T18:09:31.029875 | Extract Point Changed | radius=179, position=(187, 446)
+2026-05-26T18:09:31.071885 | Extract Point Changed | radius=179, position=(183, 449)
+2026-05-26T18:09:31.113894 | Extract Point Changed | radius=179, position=(180, 452)
+2026-05-26T18:09:31.156907 | Extract Point Changed | radius=179, position=(177, 455)
+2026-05-26T18:11:08.630375 | Application Start | 
+2026-05-26T18:11:08.630375 | User Study Start | participant_id=P01, ab_flip=normal
+2026-05-26T18:11:20.836893 | Video Processed | videos/userstudy/training.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:11:20.846895 | Video Loaded | videos/userstudy/training.mp4, Acceleration Phase
+2026-05-26T18:11:21.407870 | UI Ready | Video: videos/userstudy/training.mp4, Processing Method: Acceleration Phase
+2026-05-26T18:12:58.716730 | Extract Point Changed | radius=12, position=(257, 125)
+2026-05-26T18:12:58.950255 | Extract Point Changed | radius=22, position=(257, 125)
+2026-05-26T18:12:58.989940 | Extract Point Changed | radius=32, position=(257, 125)
+2026-05-26T18:13:09.934013 | Video Processed | videos/userstudy/gun.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:13:09.942014 | Video Loaded | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T18:13:10.207481 | Video Reloaded, UI Ready | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T18:13:36.602799 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:13:36.639807 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:13:37.863490 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:14:02.016965 | Pose Analysis Completed | tracks=2, model=yolo11n-pose.pt, confidence=0.35, track_match_threshold=0.15, max_frame_gap=12, min_track_frames=3
+2026-05-26T18:14:03.170585 | Extract Point Changed | radius=29, position=(180, 320)
+2026-05-26T18:14:03.243278 | Extract Point Changed | radius=44, position=(180, 320)
+2026-05-26T18:14:03.302292 | Extract Point Changed | radius=49, position=(180, 320)
+2026-05-26T18:14:03.362304 | Extract Point Changed | radius=54, position=(180, 320)
+2026-05-26T18:14:03.620955 | Extract Point Changed | radius=59, position=(180, 320)
+2026-05-26T18:14:03.693648 | Extract Point Changed | radius=84, position=(180, 320)
+2026-05-26T18:14:03.937881 | Extract Point Changed | radius=89, position=(180, 320)
+2026-05-26T18:14:04.012575 | Extract Point Changed | radius=114, position=(180, 320)
+2026-05-26T18:14:04.221780 | Extract Point Changed | radius=119, position=(180, 320)
+2026-05-26T18:14:04.298141 | Extract Point Changed | radius=139, position=(180, 320)
+2026-05-26T18:14:04.362155 | Extract Point Changed | radius=144, position=(180, 320)
+2026-05-26T18:14:04.588904 | Extract Point Changed | radius=149, position=(180, 320)
+2026-05-26T18:14:04.664952 | Extract Point Changed | radius=164, position=(180, 320)
+2026-05-26T18:14:05.189907 | Extract Point Changed | radius=164, position=(247, 365)
+2026-05-26T18:14:05.267580 | Extract Point Changed | radius=164, position=(244, 377)
+2026-05-26T18:14:05.331594 | Extract Point Changed | radius=164, position=(237, 413)
+2026-05-26T18:14:05.396609 | Extract Point Changed | radius=164, position=(234, 438)
+2026-05-26T18:14:05.460623 | Extract Point Changed | radius=164, position=(234, 450)
+2026-05-26T18:14:05.532640 | Extract Point Changed | radius=164, position=(234, 459)
+2026-05-26T18:14:05.639277 | Extract Point Changed | radius=164, position=(234, 460)
+2026-05-26T18:14:05.716970 | Extract Point Changed | radius=164, position=(216, 474)
+2026-05-26T18:14:05.780984 | Extract Point Changed | radius=164, position=(205, 476)
+2026-05-26T18:14:05.844999 | Extract Point Changed | radius=164, position=(200, 475)
+2026-05-26T18:14:05.909013 | Extract Point Changed | radius=164, position=(197, 472)
+2026-05-26T18:14:05.973028 | Extract Point Changed | radius=164, position=(191, 470)
+2026-05-26T18:14:06.037042 | Extract Point Changed | radius=164, position=(189, 469)
+2026-05-26T18:14:06.102056 | Extract Point Changed | radius=164, position=(188, 469)
+2026-05-26T18:14:06.166071 | Extract Point Changed | radius=164, position=(183, 465)
+2026-05-26T18:14:06.232085 | Extract Point Changed | radius=164, position=(178, 464)
+2026-05-26T18:14:06.297100 | Extract Point Changed | radius=164, position=(177, 464)
+2026-05-26T18:14:06.807182 | Extract Point Changed | radius=169, position=(177, 464)
+2026-05-26T18:14:06.886595 | Extract Point Changed | radius=174, position=(177, 464)
+2026-05-26T18:14:07.374033 | Extract Point Changed | radius=179, position=(177, 464)
+2026-05-26T18:14:13.043364 | Video Scrub (keyboard) | 0->0
+2026-05-26T18:14:13.159809 | Playback Started from UI | 
+2026-05-26T18:14:15.107888 | Playback Stopped from UI | 
+2026-05-26T18:14:18.350700 | Pose Tracks Merged | merge_ids=[1, 2], merged_id=1
+2026-05-26T18:15:34.127644 | Application Start | 
+2026-05-26T18:15:34.127644 | User Study Start | participant_id=P01, ab_flip=normal
+2026-05-26T18:15:47.118566 | Video Processed | videos/userstudy/training.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:15:47.128569 | Video Loaded | videos/userstudy/training.mp4, Acceleration Phase
+2026-05-26T18:15:47.693696 | UI Ready | Video: videos/userstudy/training.mp4, Processing Method: Acceleration Phase
+2026-05-26T18:15:50.424178 | Extract Point Changed | radius=12, position=(268, 77)
+2026-05-26T18:15:50.657703 | Extract Point Changed | radius=17, position=(268, 77)
+2026-05-26T18:15:50.697029 | Extract Point Changed | radius=32, position=(268, 77)
+2026-05-26T18:15:50.720037 | Extract Point Changed | radius=37, position=(268, 77)
+2026-05-26T18:16:00.793517 | Video Processed | videos/userstudy/gun.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:16:00.802518 | Video Loaded | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T18:16:01.083782 | Video Reloaded, UI Ready | videos/userstudy/gun.mp4, Acceleration Phase
+2026-05-26T18:16:27.014941 | Video Processed | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase, phase_algo=PhaseAlgorithm.ACCEL, sigma=0.0, attenuate=False, ref_idx=0, freq_lo=1.0, freq_hi=11.0
+2026-05-26T18:16:27.057951 | Video Loaded | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:16:28.303235 | Video Reloaded, UI Ready | C:\Users\Yeonwoo Lee\Desktop\class_Wearable\HapticLens\WUI_test\videos\userstudy\danceVideoclip1.mp4, Acceleration Phase
+2026-05-26T18:16:29.324467 | Extract Point Changed | radius=34, position=(180, 320)
+2026-05-26T18:16:29.372427 | Extract Point Changed | radius=54, position=(180, 320)
+2026-05-26T18:16:29.406434 | Extract Point Changed | radius=59, position=(180, 320)
+2026-05-26T18:16:29.607305 | Extract Point Changed | radius=64, position=(180, 320)
+2026-05-26T18:16:29.654992 | Extract Point Changed | radius=94, position=(180, 320)
+2026-05-26T18:16:29.907551 | Extract Point Changed | radius=104, position=(180, 320)
+2026-05-26T18:16:29.956238 | Extract Point Changed | radius=109, position=(180, 320)
+2026-05-26T18:16:30.108090 | Extract Point Changed | radius=114, position=(180, 320)
+2026-05-26T18:16:30.374601 | Extract Point Changed | radius=124, position=(180, 320)
+2026-05-26T18:16:30.425454 | Extract Point Changed | radius=139, position=(180, 320)
+2026-05-26T18:16:30.642202 | Extract Point Changed | radius=144, position=(180, 320)
+2026-05-26T18:16:30.692176 | Extract Point Changed | radius=169, position=(180, 320)
+2026-05-26T18:16:31.159578 | Extract Point Changed | radius=169, position=(269, 318)
+2026-05-26T18:16:31.210266 | Extract Point Changed | radius=169, position=(265, 335)
+2026-05-26T18:16:31.250275 | Extract Point Changed | radius=169, position=(259, 360)
+2026-05-26T18:16:31.290284 | Extract Point Changed | radius=169, position=(251, 379)
+2026-05-26T18:16:31.330292 | Extract Point Changed | radius=169, position=(248, 393)
+2026-05-26T18:16:31.369301 | Extract Point Changed | radius=169, position=(248, 406)
+2026-05-26T18:16:31.408310 | Extract Point Changed | radius=169, position=(247, 411)
+2026-05-26T18:16:31.448319 | Extract Point Changed | radius=169, position=(247, 413)
+2026-05-26T18:16:31.488328 | Extract Point Changed | radius=169, position=(246, 418)
+2026-05-26T18:16:31.527337 | Extract Point Changed | radius=169, position=(239, 428)
+2026-05-26T18:16:31.567346 | Extract Point Changed | radius=169, position=(228, 441)
+2026-05-26T18:16:31.607355 | Extract Point Changed | radius=169, position=(214, 452)
+2026-05-26T18:16:31.647364 | Extract Point Changed | radius=169, position=(206, 456)
+2026-05-26T18:16:31.686372 | Extract Point Changed | radius=169, position=(195, 460)
+2026-05-26T18:16:31.726382 | Extract Point Changed | radius=169, position=(190, 460)
+2026-05-26T18:16:31.842471 | Extract Point Changed | radius=169, position=(189, 460)
+2026-05-26T18:16:31.898161 | Extract Point Changed | radius=169, position=(184, 459)
+2026-05-26T18:16:31.938170 | Extract Point Changed | radius=169, position=(176, 452)
+2026-05-26T18:16:31.978179 | Extract Point Changed | radius=169, position=(173, 450)
+2026-05-26T18:16:32.018188 | Extract Point Changed | radius=169, position=(173, 449)
+2026-05-26T18:16:32.327084 | Extract Point Changed | radius=169, position=(173, 450)
+2026-05-26T18:16:32.388101 | Extract Point Changed | radius=169, position=(174, 452)
+2026-05-26T18:16:32.560272 | Extract Point Changed | radius=169, position=(174, 453)
+2026-05-26T18:16:32.616416 | Extract Point Changed | radius=169, position=(176, 454)
+2026-05-26T18:16:32.660427 | Extract Point Changed | radius=169, position=(178, 458)
