@@ -29,8 +29,10 @@ COCO_KEYPOINT_NAMES = (
 
 BODY_PART_NAMES = (
     "head",
-    "left_arm",
-    "right_arm",
+    "left_upper_arm",
+    "right_upper_arm",
+    "left_forearm",
+    "right_forearm",
     "upper_torso",
     "lower_torso",
     "left_leg",
@@ -249,16 +251,26 @@ def body_part_mask(
             if pts is None:
                 return None
             cv2.fillConvexPoly(mask_u8, pts, 1)
-        case "left_arm":
-            pts = _visible_points(pose, ("left_shoulder", "left_elbow", "left_wrist"), min_keypoint_confidence)
+        case "left_upper_arm":
+            pts = _visible_points(pose, ("left_shoulder", "left_elbow"), min_keypoint_confidence)
             if pts is None:
                 return None
-            cv2.polylines(mask_u8, [pts], False, 1, thickness=_limb_thickness(pts))
-        case "right_arm":
-            pts = _visible_points(pose, ("right_shoulder", "right_elbow", "right_wrist"), min_keypoint_confidence)
+            cv2.line(mask_u8, tuple(pts[0]), tuple(pts[1]), 1, thickness=_limb_thickness(pts))
+        case "right_upper_arm":
+            pts = _visible_points(pose, ("right_shoulder", "right_elbow"), min_keypoint_confidence)
             if pts is None:
                 return None
-            cv2.polylines(mask_u8, [pts], False, 1, thickness=_limb_thickness(pts))
+            cv2.line(mask_u8, tuple(pts[0]), tuple(pts[1]), 1, thickness=_limb_thickness(pts))
+        case "left_forearm":
+            pts = _visible_points(pose, ("left_elbow", "left_wrist"), min_keypoint_confidence)
+            if pts is None:
+                return None
+            cv2.line(mask_u8, tuple(pts[0]), tuple(pts[1]), 1, thickness=_limb_thickness(pts))
+        case "right_forearm":
+            pts = _visible_points(pose, ("right_elbow", "right_wrist"), min_keypoint_confidence)
+            if pts is None:
+                return None
+            cv2.line(mask_u8, tuple(pts[0]), tuple(pts[1]), 1, thickness=_limb_thickness(pts))
         case "upper_torso":
             pts = _visible_points(pose, ("left_shoulder", "right_shoulder"), min_keypoint_confidence)
             if pts is None:

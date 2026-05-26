@@ -1056,8 +1056,7 @@ with dpg.group(horizontal=True, parent=primary_window) as gconout:
                 callback=proc_type_radio_callback,
                 user_data="video_processing_method"
             )
-            if user_study_participant_save_dir:
-                dpg.hide_item(video_processing_group)  # hide in user study mode
+            # if user_study_participant_save_dir: dpg.hide_item(video_processing_group)  # hide in user study mode
         with dpg.collapsing_header(label="Pose Body-Part Haptics", default_open=False):
             with dpg.group(horizontal=True):
                 dpg.add_text("YOLO model:")

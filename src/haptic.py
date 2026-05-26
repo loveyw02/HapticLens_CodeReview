@@ -53,7 +53,7 @@ def create_hap_signal(signal_at_coords: np.ndarray, video_fs: float) -> tuple[np
 
     # ~33% in generation (5ms)
     assert len(signal_resampled_norm) == len(accel_resampled), f"Signal and Accel resampled lengths do not match: {len(signal_resampled_norm)}, {len(accel_resampled)}"
-    base_freq = 220 # A3
+    base_freq = 225
     freqs = base_freq + accel_resampled * 180
     delta_phases = 2 * np.pi * freqs / HAPTIC_SAMPLE_RATE
     phase_acc = np.cumsum(delta_phases) % (2 * np.pi)
@@ -102,7 +102,7 @@ def first_order_finite_diff_cupy(signal: cp.ndarray, fs: float) -> cp.ndarray:
 
 #     # ~33% in generation (5ms)
 #     assert len(signal_resampled_norm) == len(accel_resampled), f"Signal and Accel resampled lengths do not match: {len(signal_resampled_norm)}, {len(accel_resampled)}"
-#     base_freq = 220 # A3
+#     base_freq = 225
 #     freqs = base_freq + accel_resampled * 180
 #     delta_phases = 2 * cp.pi * freqs / HAPTIC_SAMPLE_RATE
 #     phase_acc = cp.cumsum(delta_phases) % (2 * cp.pi)
